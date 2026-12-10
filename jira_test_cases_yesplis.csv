@@ -1,0 +1,73 @@
+Summary,Work type,Description,Labels,Labels,Labels,Priority
+TC-01 Halaman utama termuat dengan benar,Task,"Precondition: Koneksi internet aktif, browser Chrome
+Langkah:
+1. Buka https://home.yesplis.com/
+2. Tunggu halaman selesai dimuat
+Data uji: -
+Expected result: Judul 'Selamat Datang di Yesplis' dan daftar menu tampil tanpa error",automated,navigasi,positif,High
+TC-02 Menu Beli Tiket mengarah ke yesplis.com,Task,"Precondition: Halaman home.yesplis.com terbuka
+Langkah:
+1. Klik menu 'Beli Tiket'
+Data uji: -
+Expected result: Pengguna diarahkan ke https://yesplis.com/ dan halaman termuat",automated,navigasi,positif,High
+TC-03 Menu Customer Services mengarah ke cs.yesplis.com,Task,"Precondition: Halaman home.yesplis.com terbuka
+Langkah:
+1. Klik menu 'Customer Services'
+Data uji: -
+Expected result: Pengguna diarahkan ke https://cs.yesplis.com dan halaman termuat",automated,navigasi,positif,Medium
+TC-04 Menu Profil Yesplis mengarah ke about.yesplis.com,Task,"Precondition: Halaman home.yesplis.com terbuka
+Langkah:
+1. Klik menu 'Profil Yesplis'
+Data uji: -
+Expected result: Pengguna diarahkan ke https://about.yesplis.com/ dan halaman termuat",automated,navigasi,positif,Medium
+TC-05 Akses alamat yang tidak ada,Task,"Precondition: Koneksi internet aktif
+Langkah:
+1. Buka https://home.yesplis.com/halaman-tidak-ada
+Data uji: Path: /halaman-tidak-ada
+Expected result: Tampil halaman error 404 atau pesan yang jelas, bukan halaman kosong/crash",automated,navigasi,negatif,Medium
+TC-06 Tautan sosial media membuka akun resmi,Task,"Precondition: Halaman home.yesplis.com terbuka
+Langkah:
+1. Scroll ke bagian bawah
+2. Klik ikon Instagram
+3. Ulangi untuk Twitter, TikTok, YouTube
+Data uji: -
+Expected result: Tiap ikon membuka akun resmi Yesplis. Manual karena berpindah ke domain eksternal yang bisa meminta login",manual,navigasi,positif,Low
+TC-07 Pencarian event dengan kata kunci yang ada,Task,"Precondition: Halaman https://yesplis.com/ terbuka
+Langkah:
+1. Klik kolom pencarian
+2. Ketik kata kunci event
+3. Tekan Enter
+Data uji: Keyword: nama event yang sedang tayang (catat nama aslinya)
+Expected result: Daftar hasil menampilkan event yang sesuai kata kunci",automated,pencarian-event,positif,High
+TC-08 Pencarian event dengan kata kunci tidak ada,Task,"Precondition: Halaman https://yesplis.com/ terbuka
+Langkah:
+1. Klik kolom pencarian
+2. Ketik kata kunci acak
+3. Tekan Enter
+Data uji: Keyword: zzqxjkw123
+Expected result: Tampil pesan bahwa event tidak ditemukan, tanpa error",automated,pencarian-event,negatif,High
+TC-09 Pencarian dengan karakter spesial,Task,"Precondition: Halaman https://yesplis.com/ terbuka
+Langkah:
+1. Klik kolom pencarian
+2. Ketik karakter spesial
+3. Tekan Enter
+Data uji: Keyword: <b>test</b> dan '""%;
+Expected result: Teks diperlakukan sebagai teks biasa, tidak ada error dan tidak ada HTML/script yang dieksekusi. Manual karena butuh pengamatan visual",manual,pencarian-event,negatif,Medium
+TC-10 Membuka detail event dari daftar,Task,"Precondition: Daftar event tampil di https://yesplis.com/
+Langkah:
+1. Klik salah satu kartu event
+Data uji: Event pertama pada daftar
+Expected result: Halaman detail event terbuka dan menampilkan nama, tanggal, dan informasi tiket. TIDAK melanjutkan ke pembayaran",automated,pencarian-event,positif,High
+TC-11 Tampilan halaman utama di layar HP,Task,"Precondition: Chrome DevTools terbuka (F12)
+Langkah:
+1. Aktifkan Toggle device toolbar (Ctrl+Shift+M)
+2. Pilih ukuran 375x667
+3. Buka https://home.yesplis.com/
+Data uji: Viewport 375x667
+Expected result: Teks dan tombol tidak terpotong, tidak ada scroll horizontal. Manual karena penilaian tata letak bersifat visual",manual,tampilan,positif,Medium
+TC-12 Menu Partnership membuka WhatsApp,Task,"Precondition: Halaman home.yesplis.com terbuka
+Langkah:
+1. Klik menu 'Partnership'
+2. Periksa tujuan tautan
+Data uji: -
+Expected result: Terbuka tautan wa.me dengan nomor yang sesuai. JANGAN mengirim pesan apa pun. Manual karena membuka aplikasi eksternal",manual,tampilan,positif,Low
